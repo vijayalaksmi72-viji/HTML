@@ -1,0 +1,49 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f2f2f2;
+}
+
+
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+
+.employee-card{
+background:white;
+width:40vw;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+text-align:center;
+}
+
+/* Image Style */
+img{
+width:50%;
+border-radius:50%;
+}
+
+/* Paragraph */
+p{
+font-size:1rem;
+}
+
+/* List */
+ul{
+list-style:none;
+padding:0;
+}
+
+/* Responsive */
+@media(max-width:600px){
+
+.employee-card{
+width:80%;
+}
+
+}

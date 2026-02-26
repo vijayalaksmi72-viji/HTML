@@ -1,0 +1,53 @@
+/* Body Style */
+body{
+font-family: Arial;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* Form Container */
+.form-container{
+background:white;
+padding:30px;
+border-radius:10px;
+width:300px;
+box-shadow:0 0 10px gray;
+}
+
+/* Form Styling */
+form{
+display:flex;
+flex-direction:column;
+}
+
+/* Labels */
+label{
+margin-top:10px;
+}
+
+/* Inputs, Select, Textarea */
+input, select, textarea{
+padding:8px;
+margin-top:5px;
+border:1px solid gray;
+border-radius:5px;
+}
+
+/* Button Style */
+button{
+margin-top:15px;
+padding:10px;
+background:blue;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* Hover Effect */
+button:hover{
+background:darkblue;
+}

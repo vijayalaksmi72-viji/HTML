@@ -1,0 +1,17 @@
+body{
+    font-family: 'Noto Sans JP' , 'Yu Gothic', 'Meiryo','MS PGothic',Arial,sans-serif;
+    background: repeating-linear-gradient(135deg,#6fbc74 0px,#f8f6f2 40px, #f3ede2 40px, #f3ede2 80px);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    min-height: 100vh;
+}
+h1{
+    text-align: center;
+    margin: 32px 0 16px 0;
+    font-family: 'Noto Sans JP','Yu Gothic','Meiryo','MS PGothic', Arial,sans-serif;
+    color: #b71c1c;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-shadow: 1px 1px 0 #fff,2px 2px 4px #e0bfb8;
+}
